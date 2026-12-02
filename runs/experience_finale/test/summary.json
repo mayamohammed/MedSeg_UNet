@@ -1,0 +1,33 @@
+{
+  "modele_selectionne": "baseline",
+  "nombre_images": 150,
+  "hd95_unite": "pixels à la résolution originale",
+  "limitation_partition": "Partition par image avec regroupement des doublons exacts. L'indépendance entre patients reste à vérifier.",
+  "metriques": {
+    "dice": {
+      "moyenne": 0.7342280907271973,
+      "ecart_type": 0.24299873736418923,
+      "indefinies": 0
+    },
+    "iou": {
+      "moyenne": 0.6276178054346816,
+      "ecart_type": 0.2517526161264125,
+      "indefinies": 0
+    },
+    "hd95": {
+      "moyenne": 100.78264666065483,
+      "ecart_type": 90.44445760944345,
+      "indefinies": 0
+    },
+    "sensibilite": {
+      "moyenne": 0.7545260444650741,
+      "ecart_type": 0.25081473322945336,
+      "indefinies": 0
+    },
+    "specificite": {
+      "moyenne": 0.961494760139345,
+      "ecart_type": 0.06702042102057768,
+      "indefinies": 0
+    }
+  }
+}

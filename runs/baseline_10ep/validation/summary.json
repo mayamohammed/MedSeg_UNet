@@ -1,0 +1,41 @@
+{
+  "ensemble": "validation",
+  "nombre_images": 150,
+  "epoque_modele": 9,
+  "seuil": 0.5,
+  "resolution": 128,
+  "hd95_unite": "pixels sur les masques prétraités",
+  "limitation_partition": "Partition par image avec regroupement des doublons exacts. L'indépendance entre patients reste à vérifier.",
+  "metriques": {
+    "dice": {
+      "moyenne": 0.5636768108979372,
+      "ecart_type": 0.21660166889157303,
+      "nombre_valides": 150,
+      "nombre_indefinies": 0
+    },
+    "iou": {
+      "moyenne": 0.4230873386392726,
+      "ecart_type": 0.2060484967505308,
+      "nombre_valides": 150,
+      "nombre_indefinies": 0
+    },
+    "hd95": {
+      "moyenne": 29.20077111957796,
+      "ecart_type": 13.691566794721396,
+      "nombre_valides": 150,
+      "nombre_indefinies": 0
+    },
+    "sensibilite": {
+      "moyenne": 0.7010301449042627,
+      "ecart_type": 0.22927779779585566,
+      "nombre_valides": 150,
+      "nombre_indefinies": 0
+    },
+    "specificite": {
+      "moyenne": 0.9189548087403845,
+      "ecart_type": 0.058508297110716465,
+      "nombre_valides": 150,
+      "nombre_indefinies": 0
+    }
+  }
+}

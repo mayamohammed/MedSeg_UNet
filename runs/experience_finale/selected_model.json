@@ -1,0 +1,5 @@
+{
+  "nom": "baseline",
+  "checkpoint": "runs/experience_finale/baseline/best.pt",
+  "selection": "meilleur Dice de validation"
+}
